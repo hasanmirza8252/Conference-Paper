@@ -43,7 +43,7 @@ The numerical simulations are performed using a fourth-order Runge–Kutta integ
 
 ## Repository Structure
 ```text
-paper-1/
+Mathematical-model-of-the-current-carrying-string-in-non-uniform-magnetic-field/
 ├── time series and phase portrait code/
 │   ├── fixedIC_fixedTem.m
 │   ├── mensys.m
