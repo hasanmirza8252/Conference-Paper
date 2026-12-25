@@ -42,7 +42,7 @@ The calculations include:
 The numerical simulations are performed using a fourth-order Runge–Kutta integration scheme implemented in `rks4.m`. The governing dynamical system is defined in `mensys.m`, while the remaining MATLAB scripts perform the parameter sweeps, local-maximum extraction, time-series calculations, phase-space analysis, and bifurcation-diagram construction.
 
 ## Repository Structure
-
+```text
 paper-1/
 ├── time series and phase portrait code/
 │   ├── fixedIC_fixedTem.m
