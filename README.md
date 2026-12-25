@@ -42,24 +42,21 @@ The calculations include:
 The numerical simulations are performed using a fourth-order Runge–Kutta integration scheme implemented in `rks4.m`. The governing dynamical system is defined in `mensys.m`, while the remaining MATLAB scripts perform the parameter sweeps, local-maximum extraction, time-series calculations, phase-space analysis, and bifurcation-diagram construction.
 
 ## Repository Structure
-\text
+
 paper-1/
-│
 ├── time series and phase portrait code/
 │   ├── fixedIC_fixedTem.m
 │   ├── mensys.m
 │   ├── phase_Space.m
 │   └── rks4.m
+│
 ├── bifurcation diagram calculation/
 │   ├── time_series_with_uniform_IC_two_loop.m
-|   ├── bifurcation_two_loop.m
+│   ├── bifurcation_two_loop.m
 │   ├── final_BD_version.m
 │   ├── locmax.m
 │   ├── mensys.m
-│   ├── rks4.m
-│   
+│   └── rks4.m
 │
 └── README.md
-
-
 
